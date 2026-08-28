@@ -1,2 +1,2 @@
-# Hospital-emergency-room-dashboards-
-Hospital-emergency-room-dashboards (Interactive Dashboard creation using MS Excel)
+# Hospital-Emergency-Room-Dashboards-
+Hospital-Emergency-Room-Dashboards (Interactive Dashboard Creation Using MS Excel)
