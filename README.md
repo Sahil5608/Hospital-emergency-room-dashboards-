@@ -180,8 +180,11 @@ It provides a centralized view of patient demographics, admissions, waiting time
 
 ---
 
+
 ## ⭐ Project
 
 **Hospital Emergency Room Dashboard | Microsoft Excel**
 
 Built using **Excel, Pivot Tables, Pivot Charts, Slicers, KPI Analysis, and Data Visualization**.
+<img width="1801" height="818" alt="Hospital Dashboard Final " src="https://github.com/user-attachments/assets/4d304f03-f64f-440c-9df7-f1c8264af93f" />
+
