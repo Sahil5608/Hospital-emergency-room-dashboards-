@@ -154,7 +154,7 @@ These insights provide a consolidated view of Emergency Room operations and can 
 Add your dashboard screenshot to showcase the final output:
 
 ```markdown
-![Hospital Emergency Room Dashboard](images/hospital-er-dashboard.png)
+![Hospital Emergency Room Dashboard](Final Dashboard Of Hospital Emergency Room.png)
 ```
 
 ---
